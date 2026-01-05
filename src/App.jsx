@@ -1,21 +1,21 @@
 import './App.css'
-import {useDispatch} from "react-redux";
-import {useEffect} from "react";
-import {loadCatalog} from "./features/catalog/catalogThunks.js";
+import Header from "./components/Header.jsx";
+import Footer from "./components/Footer.jsx";
+import Middle from "./components/Middle.jsx";
+
 
 function App() {
-const dispatch = useDispatch();
-useEffect(() => {
-  dispatch(loadCatalog())
-},[dispatch]);
 
+    return (
+        <div className="min-h-screen flex flex-col m-0 p-0">
+            <Header />
+            <Middle className="flex-1"  />
+            <Footer />
+        </div>
+    )
+}
 
-  return (
-    <>
-      <div className="App">
-        <h1 className="App-header">Bookshop</h1>
-        <p>Catalog is loading into Redux</p>
-      </div>
+export default App
     {/*Проект Книжный магазин
     Сценарий:
     1. Каталог - хранится в LocalStorage
@@ -55,8 +55,4 @@ useEffect(() => {
 
 
 
-    </>
-  )
-}
 
-export default App
