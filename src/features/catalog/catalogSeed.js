@@ -4,59 +4,76 @@ export const initBooks = [
         "author": "Leo Tolstoy",
         "isbn": "9780140447934",
         "price": 19.99,
+        "description": 'War and Peace',
     },
     {
         "title": "Crime and Punishment",
         "author": "Fyodor Dostoevsky",
         "isbn": "9780140449136",
-        "price": 15.50
+        "price": 15.50,
+        "description": 'Crime and Punishment',
     },
     {
         "title": "Anna Karenina",
         "author": "Leo Tolstoy",
         "isbn": "9780143035008",
-        "price": 17.75
+        "price": 17.75,
+        "description": 'Anna Karenina',
     },
     {
         "title": "Fathers and Sons",
         "author": "Ivan Turgenev",
         "isbn": "9780140441475",
-        "price": 12.90
+        "price": 12.90,
+        "description": 'Fathers and Sons',
     },
     {
         "title": "The Master and Margarita",
         "author": "Mikhail Bulgakov",
         "isbn": "9780141180144",
-        "price": 16.99
+        "price": 16.99,
+        "description": 'Master and Margarita',
     },
     {
         "title": "Eugene Onegin",
         "author": "Alexander Pushkin",
         "isbn": "9780140448030",
-        "price": 11.25
+        "price": 11.25,
+        "description": 'Eugene Onegin',
     },
     {
         "title": "The Three Musketeers",
         "author": "Alexandre Dumas",
         "isbn": "9780140449266",
-        "price": 13.40
+        "price": 13.40,
+        "description": 'The Three Musketeers',
     },
     {
         "title": "The Adventures of Tom Sawyer",
         "author": "Mark Twain",
         "isbn": "9780143039563",
-        "price": 12.30
+        "price": 12.30,
+        "description": 'The Adventures of Tom Sawyer',
     },
     {
         "title": "Pride and Prejudice",
         "author": "Jane Austen",
         "isbn": "9780141439518",
-        "price": 14.80
+        "price": 14.80,
+        "description": 'Pride and Prejudice',
     },
     {
         "title": "Great Expectations",
         "author": "Charles Dickens",
         "isbn": "9780141439563",
-        "price": 15.20
-    }
+        "price": 15.,
+        "description": 'Great Expectations',
+    },
+    {
+        "title": "Harry Potter and the Philosopher Stone",
+        "author": "J. K. Rowling",
+        "isbn":"9780140441499",
+        "price": 15.99,
+        "description": 'Harry Potter and the Philosopher Stone',
+    },
 ]
