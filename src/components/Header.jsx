@@ -19,7 +19,7 @@ const Header = () => {
       bg-no-repeat h-20"
         >
 
-            {/* 🔴 ОБЩИЙ FLEX-КОНТЕЙНЕР */}
+            {/*  ОБЩИЙ FLEX-КОНТЕЙНЕР */}
             <div className="flex items-center justify-between">
 
                 {/* 🟢 ЛЕВАЯ ЧАСТЬ */}

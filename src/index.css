@@ -80,3 +80,48 @@
     font-size: 18px;
 }
 
+
+
+/*flyingBooks*/
+
+@keyframes flyBooks {
+    0% {
+        transform: translateX(-10%) translateY(0) rotate(-10deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    50% {
+        transform: translateX(50vw) translateY(-15px) rotate(5deg);
+    }
+
+    100% {
+        transform: translateX(110vw) translateY(-30px) rotate(15deg);
+        opacity: 0;
+    }
+}
+
+/* 🪽 мах крыльев */
+@keyframes flap {
+    0% {
+        transform: scaleY(1);
+    }
+    50% {
+        transform: scaleY(0.7);
+    }
+    100% {
+        transform: scaleY(1);
+    }
+}
+
+/* комбинируем анимации */
+.flying-book {
+    animation:
+            flyBooks 12s linear infinite,
+            flap 1.2s ease-in-out infinite;
+    transform-origin: center;
+}
+

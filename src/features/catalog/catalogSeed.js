@@ -70,10 +70,10 @@ export const initBooks = [
         "description": 'Great Expectations',
     },
     {
-        "title": "Harry Potter and the Philosopher Stone",
-        "author": "J. K. Rowling",
+        "title": "Alice in Wonderland",
+        "author": "L. Carroll",
         "isbn":"9780140441499",
         "price": 15.99,
-        "description": 'Harry Potter and the Philosopher Stone',
+        "description": 'Alice in Wonderland',
     },
 ]
