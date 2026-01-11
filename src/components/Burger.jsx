@@ -13,7 +13,7 @@ const Burger = () => {
                 <span/>
             </button>
 
-            <nav className={`menu ${isOpen ? 'show' : ''}`}>
+            <nav className={`menu ${isOpen ? 'show' : ''} `} >
                 <a href='#'> Home </a>
                 <a href='#'> About </a>
                 <a href='#'> Contacts </a>

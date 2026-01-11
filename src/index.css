@@ -68,6 +68,7 @@
     flex-direction: column;
     gap: 15px;
     transition: right 0.3s ease;
+    z-index: 9999;
 }
 
 .menu.show {
@@ -84,44 +85,58 @@
 
 /*flyingBooks*/
 
-@keyframes flyBooks {
-    0% {
-        transform: translateX(-10%) translateY(0) rotate(-10deg);
-        opacity: 0;
-    }
-
-    10% {
-        opacity: 1;
-    }
-
-    50% {
-        transform: translateX(50vw) translateY(-15px) rotate(5deg);
-    }
-
-    100% {
-        transform: translateX(110vw) translateY(-30px) rotate(15deg);
-        opacity: 0;
-    }
+@keyframes flyBook {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+    100% { transform: translateY(0); }
 }
 
-/* 🪽 мах крыльев */
-@keyframes flap {
-    0% {
-        transform: scaleY(1);
-    }
-    50% {
-        transform: scaleY(0.7);
-    }
-    100% {
-        transform: scaleY(1);
-    }
+.animate-flyBook {
+    animation: flyBook 1s ease-in-out infinite;
 }
 
-/* комбинируем анимации */
-.flying-book {
-    animation:
-            flyBooks 12s linear infinite,
-            flap 1.2s ease-in-out infinite;
-    transform-origin: center;
+.delay-200 { animation-delay: 0.2s; }
+.delay-400 { animation-delay: 0.4s; }
+
+/*button*/
+.btn-hover {
+    transition:
+            background-color 0.2s ease,
+            transform 0.2s ease,
+            box-shadow 0.2s ease;
 }
 
+.btn-hover:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+.btn-hover:active {
+    transform: translateY(0) scale(1);
+}
+
+/*books description*/
+
+.card-overlay {
+    position: absolute;
+    inset: 0;
+
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    font-size: 0.875rem; /* text-sm */
+
+    padding: 1rem;
+
+    opacity: 0;
+    transition: opacity 300ms ease;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* аналог group-hover */
+.card:hover .card-overlay {
+    opacity: 1;
+}
