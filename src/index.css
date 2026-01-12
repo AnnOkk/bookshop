@@ -140,3 +140,28 @@
 .card:hover .card-overlay {
     opacity: 1;
 }
+
+/*card*/
+
+.card {
+    position: relative;
+
+    width: 100%;
+
+    border-radius: 0.5rem;      /* rounded */
+    border-width: 2px;
+    border-style: solid;
+    border-color: black;        /* border-b-black (см. ниже) */
+
+    height: 17.5rem;            /* h-70 → 70 * 0.25rem */
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 1.5rem;          /* text-2xl */
+    background-color: white;
+
+    overflow: hidden;
+}
