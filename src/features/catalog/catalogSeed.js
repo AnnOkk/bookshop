@@ -71,8 +71,8 @@ export const initBooks = [
     },
     {
         "title": "Alice in Wonderland",
-        "author": "L. Carroll",
-        "isbn":"9780140441499",
+        "author": "Lewis Carroll",
+        "isbn":"978014044149",
         "price": 15.99,
         "description": 'Alice in Wonderland',
     },

@@ -2,9 +2,16 @@ import './App.css'
 import Header from "./components/Header.jsx";
 import Footer from "./components/Footer.jsx";
 import Middle from "./components/Middle.jsx";
+import {useDispatch} from "react-redux";
+import {useEffect} from "react";
+import {loadCatalog} from "./features/catalog/catalogThunks.js";
 
 
 function App() {
+    const dispatch = useDispatch();
+    useEffect(() => {
+        dispatch(loadCatalog());
+    },[dispatch])
 
     return (
         <div className="min-h-screen flex flex-col m-0 p-0">

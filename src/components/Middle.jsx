@@ -1,10 +1,12 @@
-import {initBooks} from "../features/catalog/catalogSeed.js";
+import {useSelector} from "react-redux";
 
 const Middle = () => {
+
+    const bookFromStorage=useSelector(state => state.catalog.items);
     return (
         <div className=" relative flex-1 bg-gray-100 py-4 px-8">
             <div className="grid grid-cols-5 gap-10 ">
-                {initBooks.map((book) => (
+                {bookFromStorage.map((book) => (
                     <div
                         key={book.isbn}
                         className="card">
