@@ -21,14 +21,16 @@ function BookItemEdit({book, stopShowCompnent}) {
         stopShowCompnent();
     }
     return (
-        <div>
-            <input value={title} onChange={(e) => setTitle(e.target.value)}/>
-            <input value={author} onChange={(e) => setAuthor(e.target.value)}/>
-            <input value={isbn} onChange={(e) => setIsbn(e.target.value)}/>
-            <input value={price} onChange={(e) => setPrice(e.target.value)}/>
-            <button onClick={handleSave}>Save</button>
-            <button onClick={stopShowCompnent}>Cancel</button>
-        </div>
+        <div >
+            <input className='input' value={title} onChange={(e) => setTitle(e.target.value)}/>
+            <input className='input'  value={author} onChange={(e) => setAuthor(e.target.value)}/>
+            <input className='input' value={isbn} onChange={(e) => setIsbn(e.target.value)}/>
+            <input className='input' value={price} onChange={(e) => setPrice(e.target.value)}/>
+            <div className="flex gap-4 mt-2">
+            <button className='btn-action gap-4' onClick={handleSave}>Save</button>
+            <button className='btn-action gap-4' onClick={stopShowCompnent}>Cancel</button>
+            </div>
+            </div>
     )
 }
 

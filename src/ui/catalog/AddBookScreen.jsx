@@ -27,32 +27,36 @@ function AddBookScreen() {
     };
     if (!showForm) {
        return (
-           <div>
-               <button onClick={() => setShowForm(true)}>Add Book</button>
+           <div >
+               <button
+                   className="btn btn-primary"
+                   onClick={() => setShowForm(true)}>Add Book</button>
            </div>
        )
     }
     return (
-        <div>
-            <h2>Add Book</h2>
-            <div>
-                <label>Title:</label>
-                <input value={title} onChange={(e) => setTitle(e.target.value )} />
+        <div className='border border-amber-900 rounded-lg space-y-3 p-4'>
+            <h2 className="font-bold ">Add book</h2>
+            <div className="px-2">
+                <label className='font-bold'>Title:</label>
+                <input className='input' value={title} onChange={(e) => setTitle(e.target.value )} />
             </div>
-            <div>
-                <label>Author:</label>
-                <input value={author} onChange={(e) => setAuthor(e.target.value )} />
+            <div className="px-2">
+                <label className='font-bold'>Author:</label>
+                <input className='input' value={author} onChange={(e) => setAuthor(e.target.value )} />
             </div>
-            <div>
-                <label>ISBN:</label>
-                <input value={isbn} onChange={(e) => setIsbn(e.target.value )} />
+            <div className="px-2">
+                <label className='font-bold'>ISBN:</label>
+                <input className='input' value={isbn} onChange={(e) => setIsbn(e.target.value )} />
             </div>
-            <div>
-                <label>Price:</label>
-                <input value={price} onChange={(e) => setPrice(e.target.value )} />
+            <div className="px-2">
+                <label className='font-bold'>Price:</label>
+                <input className='input' value={price} onChange={(e) => setPrice(e.target.value )} />
             </div>
-            <button onClick={handleSave}>Save Book</button>
-            <button onClick={handleCancel}>Cancel</button>
+            <div className= 'flex gap-3 mt-2 justify-center'>
+            <button className="btn btn-primary" onClick={handleSave}>Save Book</button>
+            <button  className='btn btn-primary' onClick={handleCancel}>Cancel</button>
+            </div>
         </div>
     );
 }

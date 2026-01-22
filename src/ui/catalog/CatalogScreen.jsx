@@ -13,7 +13,7 @@ function CatalogScreen() {
     const items = useSelector(selectCatalogItems);
     const info = useSelector(selectCatalogInfo);
     return (
-        <div>
+        <div className="book-grid grid grid-cols-5 gap-6 mb-6">
             {items.map((book) => (<BookItem key={book.isbn} book={book}/>))}
             <p>{info}</p>
         <AddBookScreen/>

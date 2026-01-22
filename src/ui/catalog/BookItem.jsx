@@ -17,13 +17,29 @@ function BookItem({book}) {
         )
     }
     return (
-        <div>
-            <div>
-                {book.title} - {book.author} - ${book.price} - {book.isbn} - Out of
-                sale: {book.flagOutOfStock.toString()}
+        <div className="book-card flex flex-col p-4 bg-white rounded-lg shadow hover:shadow-md transition">
+            <div className="flex-1 space-y-3">
+                <p className="font-semibold text-lg truncate">{book.title}</p>
+                <p className="text-gray-600 text-sm truncate">{book.author}</p>
+                <p className="text-gray-700 text-sm mt-2">ISBN: {book.isbn}</p>
             </div>
-            <button onClick={handleToggleSale}>{book.flagOutOfStock ? "Return to sale" : "Take off sale"}</button>
-            <button onClick={() => setIsEditing(true)}>Edit</button>
+
+            <p className="font-bold mt-2">${book.price}</p>
+
+            <div className="flex flex-col gap-2 mt-4">
+                <button
+                    className="btn btn-primary"
+                    onClick={handleToggleSale}
+                >
+                    {book.flagOutOfStock ? "Return to sale" : "Take off sale"}
+                </button>
+                <button
+                    className="btn btn-secondary"
+                    onClick={() => setIsEditing(true)}
+                >
+                    Edit
+                </button>
+            </div>
         </div>
     );
 }
