@@ -34,4 +34,11 @@ describe('cartSlice', () => {
         expect(state.error).toBe("ISBN is required");
         expect(state.info).toBeNull();
     })
+it("should set error if newItems  is not valid", () => {
+    let state = cartReducer(undefined, {type: "@@INIT"});
+    state = cartReducer(state, addItem(null));
+    expect(state.cartItems).toEqual([]);
+        expect(state.error).toBe('Invalid cart item');
+        expect(state.info).toBe(null);
+})
 })

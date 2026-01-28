@@ -40,8 +40,27 @@ const cartSlice = createSlice({
             state.info = "Item added to cart";
             state.error = null;
 
+        },
+        removeItem: (state, action) => {
+            const isbn = action.payload;
+            const existItem = state.cartItems.find((item) => item.isbn === isbn);
+            if (!existItem) {
+                state.error = "Item is not exists in cart";
+                state.info = null;
+                return;
+            }
+            if(existItem.quantity > 1) {
+                existItem.quantity -= 1;
+                state.info = "Quantity decreased";
+            } else {
+                state.cartItems=state.cartItems.filter((item) => item.isbn !== isbn);
+                state.info = "Item removed from cart";
+            }
+            state.error = null;
+
         }
     },
+
 });
-export const {addItem} = cartSlice.actions;
+export const {addItem,removeItem} = cartSlice.actions;
 export const cartReducer = cartSlice.reducer;
