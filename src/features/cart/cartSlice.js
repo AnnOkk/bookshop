@@ -88,6 +88,11 @@ const cartSlice = createSlice({
             state.info = "quantity updated";
         }
     },
+    setCart: (state, action) => {
+        state.cartItems = action.payload;
+        state.error = null;
+        state.info = 'Cart loaded'
+    }
 });
-export const {addItem, removeItem, changeQuantity} = cartSlice.actions;
+export const {addItem, removeItem, changeQuantity, setCart} = cartSlice.actions;
 export const cartReducer = cartSlice.reducer;
