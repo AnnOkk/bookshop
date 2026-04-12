@@ -31,7 +31,7 @@ const orderItemSchema = new mongoose.Schema({
         required: true,
         min: 1
     }
-}, { _id: false });
+}, {_id: false});
 
 const orderSchema = new mongoose.Schema({
     buyer: {
@@ -62,12 +62,19 @@ const orderSchema = new mongoose.Schema({
         type: Date,
         default: Date.now
     },
-    saleLevel:{
+    saleLevel: {
         type: String,
         enum: ['VIP', 'PREMIUM', 'REGULAR'],
         default: 'REGULAR' //???
     }
 
+}, {
+    toJSON: {
+        transform: (doc, ret) => {
+            ret.id = doc._id;
+            delete ret._id;
+        }
+    }
 })
 
 export default mongoose.model('Order', orderSchema, 'orders');
