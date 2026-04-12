@@ -17,7 +17,7 @@ import mongoose from 'mongoose';
 
 
 const orderItemSchema = new mongoose.Schema({
-    book: {
+    book: { //in service must be populate()
         type: mongoose.Schema.Types.ObjectId,  //!!!в этом поле хранится ссылка на книгу из коллекции Book”
         ref: 'Book' //!!!ссылка
     },
